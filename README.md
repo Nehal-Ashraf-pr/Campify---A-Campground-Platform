@@ -18,6 +18,4 @@ Passport.js for user authentication
 Version Control:
 Git and GitHub for version control and collaboration
 
-For any questions, issues, or contributions, feel free to reach out via GitHub issues or contact me directly:
-Email: nikunjsingla2005@gmail.com
-GitHub: https://github.com/Nikunj12121
+
